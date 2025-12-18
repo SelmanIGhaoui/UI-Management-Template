@@ -2,6 +2,7 @@ using System;
 using System.Collections;
 using UnityEngine;
 using UnityEngine.InputSystem;
+using TMPro;
 
 public class PlayerController : MonoBehaviour
 {
@@ -22,6 +23,8 @@ public class PlayerController : MonoBehaviour
     [SerializeField] private float speed;
     [SerializeField] private float jumpHeight;
     [SerializeField] private BoxCollider2D attackHitbox;
+    [SerializeField] private int maxHP;
+    private int hp;
 
     private void Start()
     {
@@ -38,6 +41,11 @@ public class PlayerController : MonoBehaviour
         attack.started += Attack;
 
         attackHitbox.gameObject.SetActive(false);
+
+        hp = maxHP;
+        GameEvents.Instance.PlayerDamaged(hp, maxHP);
+
+
     }
 
     private void Update()
@@ -101,6 +109,16 @@ public class PlayerController : MonoBehaviour
 
     public void GetHurt()
     {
+        hp -= 5;
+
+        if (hp <= 0)
+        {
+            hp = 0;
+            //DESTH CODE HERE
+        }
+
+        GameEvents.Instance.PlayerDamaged(hp, maxHP);
+
         if (!controlsLocked)
         {
             StartCoroutine(HurtRoutine());

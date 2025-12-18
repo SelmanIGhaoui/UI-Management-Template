@@ -132,9 +132,13 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 704545461}
     m_Modifications:
+    - target: {fileID: 2682326706603821259, guid: 11ae361c27723c34598b972e9dd50557, type: 3}
+      propertyPath: m_text
+      value: Exit
+      objectReference: {fileID: 0}
     - target: {fileID: 8840677417851991637, guid: 11ae361c27723c34598b972e9dd50557, type: 3}
       propertyPath: m_Name
-      value: Button (2)
+      value: Exit
       objectReference: {fileID: 0}
     - target: {fileID: 9116281236351760409, guid: 11ae361c27723c34598b972e9dd50557, type: 3}
       propertyPath: m_Pivot.x
@@ -388,9 +392,45 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 491407641}
     m_Modifications:
+    - target: {fileID: 2020783079135956472, guid: 11ae361c27723c34598b972e9dd50557, type: 3}
+      propertyPath: m_OnClick.m_PersistentCalls.m_Calls.Array.size
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 2020783079135956472, guid: 11ae361c27723c34598b972e9dd50557, type: 3}
+      propertyPath: m_OnClick.m_PersistentCalls.m_Calls.Array.data[0].m_Mode
+      value: 5
+      objectReference: {fileID: 0}
+    - target: {fileID: 2020783079135956472, guid: 11ae361c27723c34598b972e9dd50557, type: 3}
+      propertyPath: m_OnClick.m_PersistentCalls.m_Calls.Array.data[0].m_Target
+      value: 
+      objectReference: {fileID: 176333678}
+    - target: {fileID: 2020783079135956472, guid: 11ae361c27723c34598b972e9dd50557, type: 3}
+      propertyPath: m_OnClick.m_PersistentCalls.m_Calls.Array.data[0].m_CallState
+      value: 2
+      objectReference: {fileID: 0}
+    - target: {fileID: 2020783079135956472, guid: 11ae361c27723c34598b972e9dd50557, type: 3}
+      propertyPath: m_OnClick.m_PersistentCalls.m_Calls.Array.data[0].m_MethodName
+      value: OpenPanel
+      objectReference: {fileID: 0}
+    - target: {fileID: 2020783079135956472, guid: 11ae361c27723c34598b972e9dd50557, type: 3}
+      propertyPath: m_OnClick.m_PersistentCalls.m_Calls.Array.data[0].m_TargetAssemblyTypeName
+      value: MenuManager, Assembly-CSharp
+      objectReference: {fileID: 0}
+    - target: {fileID: 2020783079135956472, guid: 11ae361c27723c34598b972e9dd50557, type: 3}
+      propertyPath: m_OnClick.m_PersistentCalls.m_Calls.Array.data[0].m_Arguments.m_StringArgument
+      value: MainMenu
+      objectReference: {fileID: 0}
+    - target: {fileID: 2020783079135956472, guid: 11ae361c27723c34598b972e9dd50557, type: 3}
+      propertyPath: m_OnClick.m_PersistentCalls.m_Calls.Array.data[0].m_Arguments.m_ObjectArgumentAssemblyTypeName
+      value: UnityEngine.Object, UnityEngine
+      objectReference: {fileID: 0}
+    - target: {fileID: 2682326706603821259, guid: 11ae361c27723c34598b972e9dd50557, type: 3}
+      propertyPath: m_text
+      value: Back
+      objectReference: {fileID: 0}
     - target: {fileID: 8840677417851991637, guid: 11ae361c27723c34598b972e9dd50557, type: 3}
       propertyPath: m_Name
-      value: Button
+      value: Back
       objectReference: {fileID: 0}
     - target: {fileID: 9116281236351760409, guid: 11ae361c27723c34598b972e9dd50557, type: 3}
       propertyPath: m_Pivot.x
@@ -565,6 +605,7 @@ GameObject:
   - component: {fileID: 367815100}
   - component: {fileID: 367815099}
   - component: {fileID: 367815098}
+  - component: {fileID: 367815101}
   m_Layer: 5
   m_Name: MainMenu
   m_TagString: Untagged
@@ -643,6 +684,18 @@ CanvasRenderer:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 367815096}
   m_CullTransparentMesh: 1
+--- !u!225 &367815101
+CanvasGroup:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 367815096}
+  m_Enabled: 1
+  m_Alpha: 1
+  m_Interactable: 1
+  m_BlocksRaycasts: 1
+  m_IgnoreParentGroups: 0
 --- !u!1 &491407640
 GameObject:
   m_ObjectHideFlags: 0
@@ -1352,6 +1405,7 @@ GameObject:
   - component: {fileID: 1185958695}
   - component: {fileID: 1185958694}
   - component: {fileID: 1185958693}
+  - component: {fileID: 1185958696}
   m_Layer: 5
   m_Name: HUD
   m_TagString: Untagged
@@ -1429,6 +1483,18 @@ CanvasRenderer:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 1185958691}
   m_CullTransparentMesh: 1
+--- !u!225 &1185958696
+CanvasGroup:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1185958691}
+  m_Enabled: 1
+  m_Alpha: 1
+  m_Interactable: 1
+  m_BlocksRaycasts: 1
+  m_IgnoreParentGroups: 0
 --- !u!1 &1331968038
 GameObject:
   m_ObjectHideFlags: 0
@@ -1516,6 +1582,7 @@ GameObject:
   - component: {fileID: 1439793414}
   - component: {fileID: 1439793413}
   - component: {fileID: 1439793412}
+  - component: {fileID: 1439793415}
   m_Layer: 5
   m_Name: OptionsMenu
   m_TagString: Untagged
@@ -1594,6 +1661,18 @@ CanvasRenderer:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 1439793410}
   m_CullTransparentMesh: 1
+--- !u!225 &1439793415
+CanvasGroup:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1439793410}
+  m_Enabled: 1
+  m_Alpha: 1
+  m_Interactable: 1
+  m_BlocksRaycasts: 1
+  m_IgnoreParentGroups: 0
 --- !u!1 &1467091713
 GameObject:
   m_ObjectHideFlags: 0
@@ -1829,9 +1908,45 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 704545461}
     m_Modifications:
+    - target: {fileID: 2020783079135956472, guid: 11ae361c27723c34598b972e9dd50557, type: 3}
+      propertyPath: m_OnClick.m_PersistentCalls.m_Calls.Array.size
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 2020783079135956472, guid: 11ae361c27723c34598b972e9dd50557, type: 3}
+      propertyPath: m_OnClick.m_PersistentCalls.m_Calls.Array.data[0].m_Mode
+      value: 5
+      objectReference: {fileID: 0}
+    - target: {fileID: 2020783079135956472, guid: 11ae361c27723c34598b972e9dd50557, type: 3}
+      propertyPath: m_OnClick.m_PersistentCalls.m_Calls.Array.data[0].m_Target
+      value: 
+      objectReference: {fileID: 176333678}
+    - target: {fileID: 2020783079135956472, guid: 11ae361c27723c34598b972e9dd50557, type: 3}
+      propertyPath: m_OnClick.m_PersistentCalls.m_Calls.Array.data[0].m_CallState
+      value: 2
+      objectReference: {fileID: 0}
+    - target: {fileID: 2020783079135956472, guid: 11ae361c27723c34598b972e9dd50557, type: 3}
+      propertyPath: m_OnClick.m_PersistentCalls.m_Calls.Array.data[0].m_MethodName
+      value: OpenPanel
+      objectReference: {fileID: 0}
+    - target: {fileID: 2020783079135956472, guid: 11ae361c27723c34598b972e9dd50557, type: 3}
+      propertyPath: m_OnClick.m_PersistentCalls.m_Calls.Array.data[0].m_TargetAssemblyTypeName
+      value: MenuManager, Assembly-CSharp
+      objectReference: {fileID: 0}
+    - target: {fileID: 2020783079135956472, guid: 11ae361c27723c34598b972e9dd50557, type: 3}
+      propertyPath: m_OnClick.m_PersistentCalls.m_Calls.Array.data[0].m_Arguments.m_StringArgument
+      value: HUD
+      objectReference: {fileID: 0}
+    - target: {fileID: 2020783079135956472, guid: 11ae361c27723c34598b972e9dd50557, type: 3}
+      propertyPath: m_OnClick.m_PersistentCalls.m_Calls.Array.data[0].m_Arguments.m_ObjectArgumentAssemblyTypeName
+      value: UnityEngine.Object, UnityEngine
+      objectReference: {fileID: 0}
+    - target: {fileID: 2682326706603821259, guid: 11ae361c27723c34598b972e9dd50557, type: 3}
+      propertyPath: m_text
+      value: Play
+      objectReference: {fileID: 0}
     - target: {fileID: 8840677417851991637, guid: 11ae361c27723c34598b972e9dd50557, type: 3}
       propertyPath: m_Name
-      value: Button
+      value: Play
       objectReference: {fileID: 0}
     - target: {fileID: 9116281236351760409, guid: 11ae361c27723c34598b972e9dd50557, type: 3}
       propertyPath: m_Pivot.x
@@ -2386,9 +2501,45 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 704545461}
     m_Modifications:
+    - target: {fileID: 2020783079135956472, guid: 11ae361c27723c34598b972e9dd50557, type: 3}
+      propertyPath: m_OnClick.m_PersistentCalls.m_Calls.Array.size
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 2020783079135956472, guid: 11ae361c27723c34598b972e9dd50557, type: 3}
+      propertyPath: m_OnClick.m_PersistentCalls.m_Calls.Array.data[0].m_Mode
+      value: 5
+      objectReference: {fileID: 0}
+    - target: {fileID: 2020783079135956472, guid: 11ae361c27723c34598b972e9dd50557, type: 3}
+      propertyPath: m_OnClick.m_PersistentCalls.m_Calls.Array.data[0].m_Target
+      value: 
+      objectReference: {fileID: 176333678}
+    - target: {fileID: 2020783079135956472, guid: 11ae361c27723c34598b972e9dd50557, type: 3}
+      propertyPath: m_OnClick.m_PersistentCalls.m_Calls.Array.data[0].m_CallState
+      value: 2
+      objectReference: {fileID: 0}
+    - target: {fileID: 2020783079135956472, guid: 11ae361c27723c34598b972e9dd50557, type: 3}
+      propertyPath: m_OnClick.m_PersistentCalls.m_Calls.Array.data[0].m_MethodName
+      value: OpenPanel
+      objectReference: {fileID: 0}
+    - target: {fileID: 2020783079135956472, guid: 11ae361c27723c34598b972e9dd50557, type: 3}
+      propertyPath: m_OnClick.m_PersistentCalls.m_Calls.Array.data[0].m_TargetAssemblyTypeName
+      value: MenuManager, Assembly-CSharp
+      objectReference: {fileID: 0}
+    - target: {fileID: 2020783079135956472, guid: 11ae361c27723c34598b972e9dd50557, type: 3}
+      propertyPath: m_OnClick.m_PersistentCalls.m_Calls.Array.data[0].m_Arguments.m_StringArgument
+      value: OptionsMenu
+      objectReference: {fileID: 0}
+    - target: {fileID: 2020783079135956472, guid: 11ae361c27723c34598b972e9dd50557, type: 3}
+      propertyPath: m_OnClick.m_PersistentCalls.m_Calls.Array.data[0].m_Arguments.m_ObjectArgumentAssemblyTypeName
+      value: UnityEngine.Object, UnityEngine
+      objectReference: {fileID: 0}
+    - target: {fileID: 2682326706603821259, guid: 11ae361c27723c34598b972e9dd50557, type: 3}
+      propertyPath: m_text
+      value: Options
+      objectReference: {fileID: 0}
     - target: {fileID: 8840677417851991637, guid: 11ae361c27723c34598b972e9dd50557, type: 3}
       propertyPath: m_Name
-      value: Button (1)
+      value: Options
       objectReference: {fileID: 0}
     - target: {fileID: 9116281236351760409, guid: 11ae361c27723c34598b972e9dd50557, type: 3}
       propertyPath: m_Pivot.x
